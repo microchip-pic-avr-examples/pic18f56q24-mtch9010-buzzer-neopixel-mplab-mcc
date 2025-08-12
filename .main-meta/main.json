@@ -1,0 +1,54 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu8.mplabx.project.pic18f56q24-mtch9010-buzzer-neopixel-mplab-mcc",
+        "version": "1.0.0",
+        "displayName": "MTCH9010 Liquid Detection and Alert System",
+        "projectName":"pic18f56q24-mtch9010-buzzer-neopixel-mplab-mcc",
+        "shortDescription": "When liquid is detected, the PIC18F56Q24 triggers alerts using a buzzer and a 4x4 NeoPixel array. An onboard button cycles between buzzer only, NeoPixel only, or both.",
+        "ide": {
+            "name": "MPLAB X",
+            "semverRange": ">=6.25.0"
+        },
+        "compiler": [
+            {
+                "name": "XC8",
+                "semverRange": "^3.0.0"
+            }
+        ],
+        "dfp": {
+            "name": "PIC18F-Q_DFP",
+            "semverRange": "^1.28.451"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": ">=5.6.2"
+        },
+        "device": {
+            "metaDataVersion": "1.0.0",
+            "category": "com.microchip.portal.contentRef",
+            "content": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.device",
+                "name": "PIC18F56Q24",
+                "versionRange": "*"
+            }
+        },
+        "author": "Ethan Layton",
+        "peripherals": ["GPIO", "PWM", "CLC", "SPI" ,"TMR2"],
+        "keywords": ["Capacitive Touch", "Sensor", "MCC Melody" , "MTCH9010", "Liquid Detection", "Human Machine Interface" ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
